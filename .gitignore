@@ -1,0 +1,14 @@
+# Subproject-specific ignore
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS and checkpoints
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
